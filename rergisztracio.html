@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./sneaker.css">
+    <title>SneakerZóna – Regisztráció</title>
+</head>
+<body>
+    <header>
+<a href="./index.html"><img src="./logo.png" alt="SneakerZóna" title="SneakerZóna" id="logo"></a>
+<nav>
+    <a href="./bejeletnkezes.html" class="gomb">Bejelentkezés</a>
+     <a href="./rergisztracio.html" class="gomb">Regisztráció</a>
+</nav>
+
+    </header>
+    
+    <main>
+        <div class="urlapdoboz">
+            <h1>Regisztráció</h1>
+            <form action="#" method="post">
+               <label for="nev">Teljes név</label> 
+               <input type="text" required>
+                <label for="email">E-mail cím</label> 
+               <input type="email" required>
+               <label for="jelszo">Jelszó (legalább 8 karakter)</label> 
+               <input type="password" minlength="8" required>
+
+                <label for="jelszo2">Jelszó újra</label> 
+               <input type="password" minlength="8" required>
+
+               <label for="meret">Cipőméret</label>
+               <select name="meret" id="meret">
+                <option value="40">40</option>
+                <option value="41">41</option>
+                <option value="42">42</option>
+                <option value="43">43</option>
+                <option value="44">44</option>
+                <option value="45">45</option>
+               </select>
+               <p class="jelolo">
+                    <input type="checkbox" required>
+                    <label for="adarkezeles">Elfogadom az adatkezelési tájékoztatót</label>
+               </p>
+               <button type="submit" class="gomb">Regisztráció</button>
+
+            </form>
+                    <p>Már van fiókod? <a href="./bejeletnkezes.html">Jelentkezz be!</a></p>
+
+        </div>
+
+
+
+
+
+
+
+
+
+    </main>
+    <footer>
+       © 2026 SneakerZóna – Minden jog fenntartva. 
+    </footer>
+    
+</body>
+</html>
